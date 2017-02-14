@@ -11,3 +11,4 @@ Glide
 
 5. 源码
 6. Gradle
+插件化
